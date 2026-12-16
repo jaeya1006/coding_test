@@ -1,5 +1,14 @@
 [
   {
+    "lessonId": "181868",
+    "title": "공백으로 구분하기 2",
+    "level": "0",
+    "category": "코딩 기초 트레이닝",
+    "status": "passed",
+    "path": "programmers/코딩 기초 트레이닝/[Lv0][181868] 공백으로 구분하기 2",
+    "lastRun": "2026-12-16T18:44:45.557Z"
+  },
+  {
     "lessonId": "181944",
     "title": "홀짝 구분하기",
     "level": "0",
